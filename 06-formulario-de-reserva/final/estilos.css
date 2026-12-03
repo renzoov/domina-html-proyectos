@@ -1,0 +1,259 @@
+:root {
+  color-scheme: dark;
+  --pizarra: #13161d;
+  --tarjeta: #1b202b;
+  --campo: #12151c;
+  --tinta: #eceae4;
+  --tinta-suave: #adb3bf;
+  --ambar: #efb14d;
+  --ambar-hover: #f5c36f;
+  --borde: #313a4d;
+  --borde-campo: #444f66;
+  --error: #f68c7c;
+  --ok: #6ee7b7;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--pizarra);
+  color: var(--tinta);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.54;
+}
+
+body {
+  margin: 0;
+  padding: 1.75rem 1.25rem 3rem;
+}
+
+.pagina {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.antetitulo {
+  margin: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ambar);
+}
+
+.cabecera h1 {
+  margin: 0.25rem 0 0.4rem;
+  font-size: clamp(1.9rem, 3.6vw, 2.3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+}
+
+.bajada {
+  margin: 0;
+  max-width: 66ch;
+  color: var(--tinta-suave);
+}
+
+.indicadores {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.35rem 0;
+}
+
+.indicador {
+  padding: 0.85rem 1rem;
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+}
+
+.indicador label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+progress,
+meter {
+  display: block;
+  width: 100%;
+  height: 0.9rem;
+  accent-color: var(--ambar);
+}
+
+.ficha-form {
+  display: grid;
+  gap: 1.2rem;
+}
+
+fieldset {
+  margin: 0;
+  min-width: 0;
+  padding: 1.2rem 1.25rem;
+  background: var(--tarjeta);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+}
+
+legend {
+  padding: 0 0.45rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--ambar);
+}
+
+.campos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.95rem 1rem;
+}
+
+.campo-ancho {
+  grid-column: 1 / -1;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.req {
+  color: var(--error);
+}
+
+.campo input:not([type="checkbox"]):not([type="radio"]),
+.campo select,
+.campo textarea {
+  width: 100%;
+  padding: 0.56rem 0.75rem;
+  border: 1px solid var(--borde-campo);
+  border-radius: 6px;
+  background: var(--campo);
+  color: var(--tinta);
+  font: inherit;
+}
+
+.campo input:user-invalid,
+.campo select:user-invalid {
+  border-color: var(--error);
+}
+
+.campo input:user-valid,
+.campo select:user-valid {
+  border-color: var(--ok);
+}
+
+.opciones-grupo + .opciones-grupo {
+  margin-top: 1rem;
+}
+
+.grupo-titulo {
+  margin: 0 0 0.45rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.lista-checks {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.92rem;
+  cursor: pointer;
+}
+
+.check-item input {
+  margin-top: 0.22rem;
+  flex-shrink: 0;
+  accent-color: var(--ambar);
+}
+
+.estado {
+  padding: 0.9rem 1.05rem;
+  background: #181e29;
+  border: 1px solid #3a455c;
+  border-radius: 8px;
+  color: #d7dce6;
+}
+
+.estado output {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.65rem;
+}
+
+.acciones button {
+  padding: 0.6rem 1.05rem;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.btn-primario {
+  background: var(--ambar);
+  color: var(--pizarra);
+  border: 1.5px solid var(--ambar);
+}
+
+.btn-primario:hover {
+  background: var(--ambar-hover);
+}
+
+.btn-secundario {
+  background: var(--tarjeta);
+  color: var(--ambar);
+  border: 1.5px solid var(--ambar);
+}
+
+.btn-secundario:hover {
+  background: #242b3a;
+}
+
+.btn-terciario {
+  background: transparent;
+  color: var(--tinta-suave);
+  border: 1.5px solid var(--borde-campo);
+}
+
+.btn-terciario:hover {
+  color: var(--tinta);
+  border-color: var(--tinta-suave);
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--ambar);
+  outline-offset: 2px;
+}
+
+@media (max-width: 680px) {
+  .indicadores {
+    grid-template-columns: 1fr;
+  }
+
+  .campos-grid {
+    grid-template-columns: 1fr;
+  }
+}

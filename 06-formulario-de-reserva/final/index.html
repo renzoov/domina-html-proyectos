@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Imprenta Sur · Inscripción al taller presencial</title>
+  <meta name="description" content="Formulario completo de inscripción en HTML5 puro con fieldset, inputmode, datalist, validación declarativa y formnovalidate.">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="pagina">
+    <!-- PASO 1: Cabecera editorial e indicadores nativos <progress> y <meter> -->
+    <header class="cabecera">
+      <p class="antetitulo">Convocatoria 2026 · Taller anual presencial</p>
+      <h1>Imprenta Sur · Solicitud de plaza</h1>
+      <p class="bajada">Completa la ficha de inscripción en cinco bloques. La validación funciona de forma nativa en tu navegador sin usar JavaScript.</p>
+    </header>
+
+    <section class="indicadores" aria-label="Estado de convocatoria y cupos">
+      <div class="indicador">
+        <label for="progreso-ficha">Bloques preparados para envío (3 etapas incluidas)</label>
+        <progress id="progreso-ficha" value="3" max="3">100%</progress>
+      </div>
+      <div class="indicador">
+        <label for="cupo-grupo">Plazas ocupadas en el grupo de mañana (18 de 24)</label>
+        <meter id="cupo-grupo" value="18" min="0" max="24" low="8" high="20" optimum="12">18 de 24 plazas</meter>
+      </div>
+    </section>
+    <!-- FIN PASO 1 -->
+
+    <main>
+      <form class="ficha-form" action="#estado-envio" method="get">
+        <!-- PASO 2: Primer <fieldset> de identidad, correo y teléfono -->
+        <fieldset>
+          <legend>1. Identidad y contacto</legend>
+          <div class="campos-grid">
+            <div class="campo campo-ancho">
+              <label for="nombre">Nombre y apellidos <span class="req">*</span></label>
+              <input
+                id="nombre"
+                name="nombre"
+                type="text"
+                required
+                minlength="3"
+                autocomplete="name"
+                enterkeyhint="next"
+                placeholder="Ej. Valeria Mendoza"
+              >
+            </div>
+
+            <div class="campo">
+              <label for="correo">Correo electrónico <span class="req">*</span></label>
+              <input
+                id="correo"
+                name="correo"
+                type="email"
+                required
+                autocomplete="email"
+                enterkeyhint="next"
+                placeholder="valeria@correo.ejemplo"
+              >
+            </div>
+
+            <div class="campo">
+              <label for="telefono">Teléfono de contacto <span class="req">*</span></label>
+              <input
+                id="telefono"
+                name="telefono"
+                type="tel"
+                inputmode="tel"
+                required
+                pattern="[0-9 +()-]{7,18}"
+                autocomplete="tel"
+                enterkeyhint="next"
+                placeholder="+34 612 345 678"
+              >
+            </div>
+          </div>
+        </fieldset>
+        <!-- FIN PASO 2 -->
+
+        <!-- PASO 3: Segundo <fieldset> con teclados móviles (inputmode) y fecha -->
+        <fieldset>
+          <legend>2. Código postal y fecha preferida</legend>
+          <div class="campos-grid">
+            <div class="campo">
+              <label for="cp">Código postal (5 cifras) <span class="req">*</span></label>
+              <input
+                id="cp"
+                name="cp"
+                type="text"
+                inputmode="numeric"
+                pattern="[0-9]{5}"
+                maxlength="5"
+                required
+                autocomplete="postal-code"
+                enterkeyhint="next"
+                placeholder="28015"
+              >
+            </div>
+
+            <div class="campo">
+              <label for="fecha">Fecha de incorporación <span class="req">*</span></label>
+              <input
+                id="fecha"
+                name="fecha"
+                type="date"
+                min="2026-05-01"
+                max="2026-10-31"
+                required
+              >
+            </div>
+          </div>
+        </fieldset>
+        <!-- FIN PASO 3 -->
+
+        <!-- PASO 4: Tercer <fieldset> con <select>/<optgroup> y sugerencias <datalist> -->
+        <fieldset>
+          <legend>3. Turno formativo y sede habitual</legend>
+          <div class="campos-grid">
+            <div class="campo">
+              <label for="turno">Nivel y turno semanal <span class="req">*</span></label>
+              <select id="turno" name="turno" required>
+                <option value="">Selecciona una opción...</option>
+                <optgroup label="Turno de mañana (09:30–13:00)">
+                  <option value="iniciacion-m">Encuadernación japonesa · Inicial</option>
+                  <option value="tipografia-m">Composición tipográfica · Intermedio</option>
+                </optgroup>
+                <optgroup label="Turno de tarde (17:00–20:30)">
+                  <option value="cartonaje-t">Cartonaje y lomo curvo · Intermedio</option>
+                  <option value="taller-libre">Taller libre asistido · Avanzado</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div class="campo">
+              <label for="ciudad">Ciudad desde la que asistes</label>
+              <input
+                id="ciudad"
+                name="ciudad"
+                type="text"
+                list="ciudades-taller"
+                enterkeyhint="next"
+                placeholder="Escribe o elige de la lista"
+              >
+              <datalist id="ciudades-taller">
+                <option value="Madrid"></option>
+                <option value="Valencia"></option>
+                <option value="Bilbao"></option>
+                <option value="Sevilla"></option>
+                <option value="Zaragoza"></option>
+              </datalist>
+            </div>
+          </div>
+        </fieldset>
+        <!-- FIN PASO 4 -->
+
+        <!-- PASO 5: Cuarto <fieldset> con radio buttons y casillas opcionales -->
+        <fieldset>
+          <legend>4. Modalidad práctica y equipamiento</legend>
+          <div class="opciones-grupo">
+            <p class="grupo-titulo">¿Qué estación de trabajo prefieres?</p>
+            <div class="lista-checks">
+              <label class="check-item"><input type="radio" name="mesa" value="prensa" checked> Prensa de hierro y plegadera</label>
+              <label class="check-item"><input type="radio" name="mesa" value="corte"> Mesa de corte y guillotina manual</label>
+              <label class="check-item"><input type="radio" name="mesa" value="tipos"> Chibalete de tipos móviles</label>
+            </div>
+          </div>
+
+          <div class="opciones-grupo">
+            <p class="grupo-titulo">Necesidades y extras</p>
+            <div class="lista-checks">
+              <label class="check-item"><input type="checkbox" name="extras" value="herramientas"> Reservar kit básico de herramientas</label>
+              <label class="check-item"><input type="checkbox" name="extras" value="mesa-baja"> Solicitar mesa regulable en altura</label>
+            </div>
+          </div>
+        </fieldset>
+        <!-- FIN PASO 5 -->
+
+        <!-- PASO 6: Quinto <fieldset> con textarea, subida de boceto y aceptación -->
+        <fieldset>
+          <legend>5. Experiencia previa y confirmación</legend>
+          <div class="campos-grid">
+            <div class="campo campo-ancho">
+              <label for="notas">Cuéntanos tu experiencia o proyecto personal</label>
+              <textarea
+                id="notas"
+                name="notas"
+                rows="3"
+                maxlength="320"
+                enterkeyhint="done"
+                placeholder="Opcional: herramientas que conoces o formato de libro que quieres encuadernar."
+              ></textarea>
+            </div>
+
+            <div class="campo campo-ancho">
+              <label for="boceto">Adjuntar boceto o referencia (PDF, PNG o JPG)</label>
+              <input id="boceto" name="boceto" type="file" accept=".pdf,image/png,image/jpeg">
+            </div>
+
+            <div class="campo campo-ancho">
+              <label class="check-item check-legal">
+                <input type="checkbox" name="acepto" required>
+                Acepto las normas de uso de maquinaria y seguridad del taller <span class="req">*</span>
+              </label>
+            </div>
+          </div>
+        </fieldset>
+        <!-- FIN PASO 6 -->
+
+        <!-- PASO 7: Salida semántica <output> y nota de validación nativa -->
+        <div id="estado-envio" class="estado">
+          <output name="resumen" for="nombre correo turno">
+            Los campos marcados con * se validan al pulsar «Confirmar inscripción». Si guardas borrador se omiten temporalmente las restricciones.
+          </output>
+        </div>
+        <!-- FIN PASO 7 -->
+
+        <!-- PASO 8: Botonera con formnovalidate para borrador, reset y submit -->
+        <div class="acciones">
+          <button class="btn-secundario" type="submit" formnovalidate name="accion" value="borrador">Guardar borrador</button>
+          <button class="btn-terciario" type="reset">Limpiar ficha</button>
+          <button class="btn-primario" type="submit" name="accion" value="enviar">Confirmar inscripción</button>
+        </div>
+        <!-- FIN PASO 8 -->
+      </form>
+    </main>
+  </div>
+</body>
+</html>
