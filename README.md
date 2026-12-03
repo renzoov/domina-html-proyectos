@@ -9,7 +9,7 @@ El CSS base (`estilos.css`) y los recursos gráficos de cada proyecto ya vienen 
 | N.º | Proyecto | Nivel | Estado | Guía en la web | Demo |
 |---|---|---|---|---|---|
 | 01 | [Ficha editorial de perfil](01-ficha-de-perfil/) | Fácil | Publicado | [Ver guía](https://domina-html.pages.dev/proyectos/ficha-de-perfil) | [Ver demo](https://domina-html.pages.dev/proyectos/ficha-de-perfil/demo/) |
-| 02 | Carta de cafetería y glosario | Fácil | Próximamente | — | — |
+| 02 | [Carta de cafetería y glosario](02-carta-de-cafeteria/) | Fácil | Publicado | [Ver guía](https://domina-html.pages.dev/proyectos/carta-de-cafeteria) | [Ver demo](https://domina-html.pages.dev/proyectos/carta-de-cafeteria/demo/) |
 | 03 | Comparativa accesible de planes | Intermedio | Próximamente | — | — |
 | 04 | Portada documental con buscador | Intermedio | Próximamente | — | — |
 | 05 | Galería multimedia adaptable | Intermedio | Próximamente | — | — |

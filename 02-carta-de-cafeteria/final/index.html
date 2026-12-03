@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tostador del Puerto · Carta y guía de extracción</title>
+  <meta name="description" content="Carta de bebidas de especialidad, orígenes y receta de filtrado paso a paso en HTML5 semántico.">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="inicio">
+  <div class="carta">
+    <!-- PASO 1: Cabecera e índice de navegación con enlaces internos -->
+    <header>
+      <p class="sello">Tostador del Puerto · Temporada de otoño</p>
+      <h1>Carta de café de especialidad</h1>
+      <p class="sub">Tueste semanal en lotes pequeños · Barra de espresso y métodos manuales</p>
+      <nav aria-label="Secciones de la carta">
+        <a href="#espresso">Barra de espresso</a>
+        <a href="#filtrados">Filtrados del día</a>
+        <a href="#origenes">Glosario de orígenes</a>
+        <a href="#metodos">Receta V60</a>
+      </nav>
+    </header>
+    <!-- FIN PASO 1 -->
+
+    <main>
+      <!-- PASO 2: Barra de espresso con lista de definición <dl> -->
+      <section id="espresso" aria-labelledby="t-espresso">
+        <h2 id="t-espresso">Barra de espresso</h2>
+        <dl>
+          <dt>
+            Espresso doble
+            <span>Extracción de 18 g con cuerpo denso y crema avellana</span>
+          </dt>
+          <dd>2,60 €</dd>
+
+          <dt>
+            Cortado clásico
+            <span>Espresso doble con toque de leche vaporizada sin espuma gruesa</span>
+          </dt>
+          <dd>2,80 €</dd>
+
+          <dt>
+            Flat White
+            <span>Doble extracción corta con microespuma sedosa (160 ml)</span>
+          </dt>
+          <dd>3,30 €</dd>
+
+          <dt>
+            Tónica y espresso frío
+            <span>Carga etíope sobre tónica seca con piel de naranja</span>
+          </dt>
+          <dd>4,10 €</dd>
+        </dl>
+      </section>
+      <!-- FIN PASO 2 -->
+
+      <!-- PASO 3: Filtrados del día destacando recomendaciones con <mark> -->
+      <section id="filtrados" aria-labelledby="t-filtrados">
+        <h2 id="t-filtrados">Filtrados del día</h2>
+        <p>
+          Preparamos cada taza al momento con agua filtrada a <strong>93 °C</strong>. Hoy recomendamos probar la <mark>cosecha lavada de Huila</mark>, de acidez brillante y final dulce a panela.
+        </p>
+        <p>
+          Si prefieres una taza limpia y floral para tomar sin prisa, pide nuestro <mark>filtrado de Etiopía en V60</mark>; si buscas más cuerpo y notas de cacao, el <em>batch brew</em> de la mañana es tu mejor opción.
+        </p>
+      </section>
+      <!-- FIN PASO 3 -->
+
+      <!-- PASO 4: Orígenes y ficha técnica usando abreviaturas <abbr> -->
+      <section id="origenes" aria-labelledby="t-origenes">
+        <h2 id="t-origenes">Glosario de orígenes y tueste</h2>
+        <p>
+          Todos nuestros lotes superan los <abbr title="Specialty Coffee Association">SCA</abbr> 86 puntos en cata y se tuestan siguiendo curvas medidas de <abbr title="Rate of Rise: velocidad de subida de temperatura">RoR</abbr> y <abbr title="Metros sobre el nivel del mar">m s. n. m.</abbr> declarados por finca.
+        </p>
+
+        <div class="origenes-grid">
+          <article>
+            <h3>Huila, Colombia · 1.850 <abbr title="Metros sobre el nivel del mar">m s. n. m.</abbr></h3>
+            <p>Variedad Caturra de proceso <strong>lavado</strong>. Notas de mandarina madura, caramelo y chocolate con leche.</p>
+          </article>
+          <article>
+            <h3>Guji, Etiopía · 2.100 <abbr title="Metros sobre el nivel del mar">m s. n. m.</abbr></h3>
+            <p>Variedades locales en proceso <em>natural</em>. Aroma a jazmín, melocotón blanco y té negro.</p>
+          </article>
+        </div>
+      </section>
+      <!-- FIN PASO 4 -->
+
+      <!-- PASO 5: Receta numerada en V60 con <ol> y <time> -->
+      <section id="metodos" aria-labelledby="t-metodos">
+        <h2 id="t-metodos">Receta en casa · V60 para una taza</h2>
+        <ol start="1">
+          <li>Coloca el filtro de papel, enjuágalo con agua caliente y desecha el agua antes de añadir <strong>15 g</strong> de café molido medio.</li>
+          <li>Vierte <strong>45 ml</strong> de agua para la preinfusión (<em>bloom</em>) y espera <time datetime="PT40S">40 segundos</time> hasta que dejen de salir burbujas.</li>
+          <li>Completa con dos vertidos circulares lentos hasta alcanzar <strong>250 ml</strong> totales alrededor de <time datetime="PT2M">2 minutos</time>.</li>
+          <li>Retira el cono cuando termine de escurrir sobre <time datetime="PT2M45S">2 minutos y 45 segundos</time> y remueve la jarra antes de servir.</li>
+        </ol>
+      </section>
+      <!-- FIN PASO 5 -->
+
+      <hr>
+
+      <!-- PASO 6: Cita del tostador con blockquote/cite y pie con horario -->
+      <section aria-labelledby="t-filosofia">
+        <h2 id="t-filosofia">Nota del tostador</h2>
+        <blockquote cite="https://domina-html.pages.dev/proyectos/carta-de-cafeteria">
+          <p>«Tostar bien no es oscurecer el grano hasta que todo sepa igual; es respetar el origen en cada curva de calor.»</p>
+          <cite>Mateo Quiroga · Maestro tostador de la casa</cite>
+        </blockquote>
+      </section>
+    </main>
+
+    <footer>
+      <p>Abierto de martes a domingo · <time datetime="08:00">08:00</time> a <time datetime="19:30">19:30</time> · Muelle Norte, 14</p>
+      <a href="#inicio">Subir a la carta ↑</a>
+    </footer>
+    <!-- FIN PASO 6 -->
+  </div>
+</body>
+</html>
