@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galería Luz y Forma · Sala permanente</title>
+  <meta name="description" content="Galería multimedia en HTML5 semántico con picture adaptable, carga optimizada, video con subtítulos WebVTT y audioguía.">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="top">
+  <div class="pagina">
+    <!-- PASO 1: Cabecera de exposición y navegación por salas -->
+    <header class="cabecera">
+      <p class="antetitulo">Exposición permanente · Colección de arquitectura moderna</p>
+      <h1>Galería Luz y Forma</h1>
+      <p class="bajada">Maquetas, láminas de estudio y recorrido audiovisual sobre geometría solar en pabellones públicos.</p>
+    </header>
+
+    <nav class="salas" aria-label="Salas de la exposición">
+      <a href="#obra-principal">Pieza central</a>
+      <a href="#sala-laminas">Láminas de archivo</a>
+      <a href="#audiovisual">Sala audiovisual</a>
+    </nav>
+    <!-- FIN PASO 1 -->
+
+    <main>
+      <section id="obra-principal" aria-labelledby="t-hero">
+        <h2 id="t-hero">Pieza central · Patio Norte</h2>
+        <figure class="obra-hero">
+          <!-- PASO 2: Lámina adaptable con <picture> y fetchpriority="high" -->
+          <picture>
+            <source media="(min-width: 720px)" srcset="medios/portada-ancha.webp" type="image/webp">
+            <source media="(max-width: 719px)" srcset="medios/portada-cuadrada.webp" type="image/webp">
+            <img
+              src="medios/portada-ancha.jpg"
+              alt="Arco monolítico ocre iluminado por un haz diagonal junto a un disco dorado en sala nocturna."
+              width="1200"
+              height="640"
+              fetchpriority="high"
+              decoding="sync"
+            >
+          </picture>
+          <!-- FIN PASO 2 -->
+
+          <!-- PASO 3: Ficha técnica en <figcaption> con <time> -->
+          <figcaption>
+            <strong>Estudio VII: Arco y disco solar</strong> (<time datetime="1964">1964</time>). Formato panorámico 1200×640 en escritorio y recorte cuadrado 1:1 en pantallas móviles.
+          </figcaption>
+          <!-- FIN PASO 3 -->
+        </figure>
+      </section>
+
+      <section id="sala-laminas" aria-labelledby="t-laminas">
+        <h2 id="t-laminas">Láminas de archivo</h2>
+        <!-- PASO 4: Trío de láminas con <picture> WebP y loading="lazy" -->
+        <div class="rejilla-laminas">
+          <figure class="lamina">
+            <picture>
+              <source srcset="medios/lamina-01.webp" type="image/webp">
+              <img
+                src="medios/lamina-01.jpg"
+                alt="Composición geométrica en azul cobalto, ocre solar y plano diagonal terracota sobre papel."
+                width="800"
+                height="520"
+                loading="lazy"
+                decoding="async"
+              >
+            </picture>
+            <figcaption>Lámina I · Equilibrio cromático (<time datetime="1959">1959</time>)</figcaption>
+          </figure>
+
+          <figure class="lamina">
+            <picture>
+              <source srcset="medios/lamina-02.webp" type="image/webp">
+              <img
+                src="medios/lamina-02.jpg"
+                alt="Serie de marcos concéntricos verde bosque alrededor de un prisma triangular dorado."
+                width="800"
+                height="520"
+                loading="lazy"
+                decoding="async"
+              >
+            </picture>
+            <figcaption>Lámina II · Prisma verde (<time datetime="1962">1962</time>)</figcaption>
+          </figure>
+
+          <figure class="lamina">
+            <picture>
+              <source srcset="medios/lamina-03.webp" type="image/webp">
+              <img
+                src="medios/lamina-03.jpg"
+                alt="Relieve vertical estriado en tonos grafito con franja central marfil y óculo carmín."
+                width="800"
+                height="520"
+                loading="lazy"
+                decoding="async"
+              >
+            </picture>
+            <figcaption>Lámina III · Relieve estriado (<time datetime="1967">1967</time>)</figcaption>
+          </figure>
+        </div>
+        <!-- FIN PASO 4 -->
+      </section>
+
+      <section id="audiovisual" aria-labelledby="t-av">
+        <h2 id="t-av">Sala audiovisual y audioguía</h2>
+        <div class="av-reproductor">
+          <!-- PASO 5: Reproductor <video> con póster, <source> WebM y subtítulos <track> -->
+          <figure class="video-ficha">
+            <video
+              controls
+              preload="metadata"
+              width="1200"
+              height="675"
+              poster="medios/cartel-video.webp"
+            >
+              <source src="medios/recorrido.webm" type="video/webm">
+              <track
+                kind="subtitles"
+                src="medios/subtitulos.vtt"
+                srclang="es"
+                label="Español"
+                default
+              >
+              <p>Tu navegador no admite reproducción de video WebM. Puedes consultar la transcripción inferior.</p>
+            </video>
+            <figcaption>Recorrido animado por el Pabellón Solar (<time datetime="PT4S">4 segundos</time>, subtítulos en español activados).</figcaption>
+          </figure>
+          <!-- FIN PASO 5 -->
+
+          <!-- PASO 6: Audioguía en <audio>, descarga y transcripción <details> -->
+          <figure class="audio-ficha">
+            <figcaption><strong>Audioguía de sala · Acorde introductorio</strong> (<time datetime="PT4S">0:04</time>)</figcaption>
+            <audio controls preload="metadata" src="medios/audioguia.wav">
+              Tu navegador no admite audio integrado. Descarga el archivo desde el enlace inferior.
+            </audio>
+            <div class="audio-acciones">
+              <a class="descarga" href="medios/audioguia.wav" download="luz-y-forma-audioguia.wav">Descargar audioguía (.wav)</a>
+            </div>
+            <details class="transcripcion">
+              <summary>Leer transcripción y notas accesibles</summary>
+              <p>El recorrido muestra la entrada de luz oblicua sobre el pabellón oeste mientras el disco cenital cruza la bóveda durante cuatro segundos.</p>
+            </details>
+          </figure>
+          <!-- FIN PASO 6 -->
+        </div>
+      </section>
+    </main>
+
+    <!-- PASO 7: Pie de galería <footer> con horario y regreso -->
+    <footer class="pie">
+      <p>Horario general de visita · <time datetime="10:00">10:00</time> a <time datetime="20:00">20:00</time> · Entrada libre</p>
+      <a href="#top">Volver a la entrada ↑</a>
+    </footer>
+    <!-- FIN PASO 7 -->
+  </div>
+</body>
+</html>
