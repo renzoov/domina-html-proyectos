@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Club Folio · Comparativa de suscripciones</title>
+  <meta name="description" content="Tabla comparativa accesible de planes del Club Folio construida con HTML5 semántico.">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="pagina">
+    <header class="cabecera">
+      <h1>Club Folio · Planes de lectura</h1>
+      <p class="bajada">Elige tu modalidad de acceso al archivo digital, tertulias en directo y ediciones impresas trimestrales.</p>
+    </header>
+
+    <main>
+      <figure class="tabla-figura">
+        <table>
+          <!-- PASO 1: Título accesible caption para describir la tabla -->
+          <caption>Comparativa mensual y anual de suscripciones para el periodo 2026</caption>
+          <!-- FIN PASO 1 -->
+
+          <!-- PASO 2: Columnas semánticas con colgroup y col -->
+          <colgroup>
+            <col class="col-concepto">
+            <col class="col-plan">
+            <col class="col-plan col-destacado">
+            <col class="col-plan">
+          </colgroup>
+          <!-- FIN PASO 2 -->
+
+          <!-- PASO 3: Cabecera de tabla thead con scope="col" -->
+          <thead>
+            <tr>
+              <th scope="col">Prestación incluida</th>
+              <th scope="col">Lector Digital <span class="precio">6 €/mes</span></th>
+              <th scope="col">Edición Completa <span class="precio">12 €/mes</span></th>
+              <th scope="col">Club Mecenas <span class="precio">22 €/mes</span></th>
+            </tr>
+          </thead>
+          <!-- FIN PASO 3 -->
+
+          <tbody>
+            <!-- PASO 4: Filas de funciones con scope="row" -->
+            <tr>
+              <th scope="row">Archivo completo en línea (<abbr title="Formato estándar abierto">EPUB</abbr> y web)</th>
+              <td>Ilimitado</td>
+              <td>Ilimitado</td>
+              <td>Ilimitado</td>
+            </tr>
+            <tr>
+              <th scope="row">Descarga sin <abbr title="Digital Rights Management">DRM</abbr> para lector electrónico</th>
+              <td>Hasta 3 títulos/mes</td>
+              <td>Ilimitada</td>
+              <td>Ilimitada + audiolibros</td>
+            </tr>
+            <tr>
+              <th scope="row">Cuadernos trimestrales en papel</th>
+              <td>No incluido</td>
+              <td>4 envíos al año</td>
+              <td>4 envíos + edición firmada</td>
+            </tr>
+            <!-- FIN PASO 4 -->
+
+            <!-- PASO 5: Fila separadora de bloque usando colspan -->
+            <tr class="grupo-fila">
+              <th scope="colgroup" colspan="4">Comunidad, club de debate y eventos</th>
+            </tr>
+            <tr>
+              <th scope="row">Encuentros mensuales con autoras</th>
+              <td>Acceso en diferido</td>
+              <td>Directo y grabación</td>
+              <td>Directo + mesa reducida</td>
+            </tr>
+            <tr>
+              <th scope="row">Plazas invitadas para acompañante</th>
+              <td>No incluido</td>
+              <td>1 invitación al año</td>
+              <td>4 invitaciones al año</td>
+            </tr>
+            <!-- FIN PASO 5 -->
+          </tbody>
+
+          <!-- PASO 6: Resumen anual en tfoot -->
+          <tfoot>
+            <tr>
+              <th scope="row">Total con pago anual (2 meses gratis)</th>
+              <td>60 €/año</td>
+              <td>120 €/año</td>
+              <td>220 €/año</td>
+            </tr>
+          </tfoot>
+          <!-- FIN PASO 6 -->
+        </table>
+
+        <!-- PASO 7: Pie descriptivo en figcaption y nota aclaratoria aside -->
+        <figcaption>Todos los precios incluyen impuestos y envío peninsular en las modalidades impresas. Puedes cambiar de plan en cualquier renovación.</figcaption>
+      </figure>
+
+      <aside aria-label="Información para bibliotecas y centros educativos">
+        <strong>¿Gestionas una biblioteca o club universitario?</strong> Escribe a <a href="mailto:colegios@clubfolio.ejemplo">colegios@clubfolio.ejemplo</a> para solicitar licencias de lectura compartida con tarifa institucional.
+      </aside>
+      <!-- FIN PASO 7 -->
+    </main>
+  </div>
+</body>
+</html>
