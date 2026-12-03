@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hemeroteca Meridiano · Portada documental</title>
+  <meta name="description" content="Portada documental de archivo urbano y arquitectura civil construida con landmarks HTML5, buscador nativo y enlaces externos seguros.">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="top">
+  <div class="pagina">
+    <!-- PASO 1: Skip link accesible y cabecera principal -->
+    <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+    <header class="cabecera">
+      <p class="cabecera-edicion">Edición n.º 14 · Archivo y crónica documental</p>
+      <h1>Hemeroteca Meridiano</h1>
+      <p class="bajada">Crónicas ilustradas sobre infraestructura pública, memoria ferroviaria y arquitectura cívica en Iberoamérica.</p>
+    </header>
+    <!-- FIN PASO 1 -->
+
+    <!-- PASO 2: Barra de navegación principal con anclas y aria-current -->
+    <nav class="navegacion" aria-label="Secciones de la portada">
+      <a href="#top" aria-current="page">Portada</a>
+      <a href="#destacado">Reportaje central</a>
+      <a href="#archivo">Crónicas recientes</a>
+      <a href="#recursos">Archivos externos</a>
+    </nav>
+    <!-- FIN PASO 2 -->
+
+    <!-- PASO 3: Buscador semántico nativo con <search> -->
+    <search class="buscador">
+      <form class="buscador-form" action="#archivo" method="get">
+        <label for="consulta">Explorar el catálogo por ciudad, año o temática</label>
+        <div class="buscador-fila">
+          <input
+            id="consulta"
+            name="q"
+            type="search"
+            placeholder="Ej. viaductos 1954, estaciones, cemento..."
+            autocomplete="off"
+          >
+          <button type="submit">Buscar</button>
+        </div>
+      </form>
+    </search>
+    <!-- FIN PASO 3 -->
+
+    <div class="cuerpo">
+      <main id="contenido" tabindex="-1">
+        <!-- PASO 4: Reportaje destacado en <section> y <article> con <time> -->
+        <section id="destacado" aria-labelledby="t-destacado">
+          <h2 id="t-destacado">Reportaje de portada</h2>
+          <article class="cronica-principal">
+            <p class="meta">
+              <span class="etiqueta">Serie Infraestructura</span>
+              <time datetime="2026-04-12">12 de abril de 2026</time>
+            </p>
+            <h3>Los puentes de celosía que unieron el altiplano en cinco décadas</h3>
+            <p>A partir de planos originales rescatados en cuatro archivos municipales, reconstruimos cómo las cuadrillas ferroviarias levantaron diecisiete viaductos metálicos entre <time datetime="1912">1912</time> y <time datetime="1961">1961</time>.</p>
+            <p class="autor">Por Elena Valdivia · Lectura de 11 minutos</p>
+          </article>
+        </section>
+        <!-- FIN PASO 4 -->
+
+        <!-- PASO 5: Archivo de crónicas recientes con tres <article> -->
+        <section id="archivo" aria-labelledby="t-archivo">
+          <h2 id="t-archivo">Crónicas recientes</h2>
+          <div class="rejilla-cronicas">
+            <article class="ficha">
+              <p class="meta">
+                <span class="etiqueta">Cartografía</span>
+                <time datetime="2026-03-28">28 mar 2026</time>
+              </p>
+              <h3>Atlas de mercados centrales techados con bóveda laminar</h3>
+              <p>Inventario fotográfico de veinticuatro mercados de abasto proyectados entre 1948 y 1968.</p>
+              <a href="#destacado">Leer ficha completa →</a>
+            </article>
+
+            <article class="ficha">
+              <p class="meta">
+                <span class="etiqueta">Tipografía pública</span>
+                <time datetime="2026-03-15">15 mar 2026</time>
+              </p>
+              <h3>Rótulos esmaltados en estaciones de cercanías</h3>
+              <p>Cómo se estandarizó la rotulación ferroviaria de alto contraste antes de la era digital.</p>
+              <a href="#destacado">Leer ficha completa →</a>
+            </article>
+
+            <article class="ficha">
+              <p class="meta">
+                <span class="etiqueta">Archivo hidráulico</span>
+                <time datetime="2026-02-21">21 feb 2026</time>
+              </p>
+              <h3>Torretas de bombeo y depósitos elevados de barrio</h3>
+              <p>Rutas caminables por antiguos depósitos de agua convertidos en miradores vecinales.</p>
+              <a href="#destacado">Leer ficha completa →</a>
+            </article>
+          </div>
+        </section>
+        <!-- FIN PASO 5 -->
+      </main>
+
+      <!-- PASO 6: Barra lateral <aside> con enlaces externos seguros -->
+      <aside id="recursos" class="lateral" aria-labelledby="t-recursos">
+        <h2 id="t-recursos">Archivos documentales aliados</h2>
+        <p class="lateral-intro">Repositorios públicos de consulta abierta verificados para contrastar fuentes primarias.</p>
+        <ul class="lista-enlaces">
+          <li>
+            <a href="https://archive.org" target="_blank" rel="noopener noreferrer">Internet Archive · Colección de planos <span aria-hidden="true">↗</span></a>
+            <span>Hemeroteca digital internacional (abre en nueva pestaña).</span>
+          </li>
+          <li>
+            <a href="https://gallica.bnf.fr" target="_blank" rel="noopener noreferrer">Gallica · Láminas de ingeniería <span aria-hidden="true">↗</span></a>
+            <span>Catálogo histórico en alta resolución (abre en nueva pestaña).</span>
+          </li>
+          <li>
+            <a href="https://wikimedia.org" target="_blank" rel="noopener noreferrer">Wikimedia Commons · Fotografía histórica <span aria-hidden="true">↗</span></a>
+            <span>Banco de dominio público con licencia abierta (abre en nueva pestaña).</span>
+          </li>
+        </ul>
+      </aside>
+      <!-- FIN PASO 6 -->
+    </div>
+
+    <!-- PASO 7: Pie de página <footer> con contacto editorial y regreso al inicio -->
+    <footer class="pie">
+      <address>
+        Redacción y archivo · <a href="mailto:archivo@meridiano.ejemplo">archivo@meridiano.ejemplo</a> · Edición trimestral independiente
+      </address>
+      <a class="volver" href="#top">Volver arriba ↑</a>
+    </footer>
+    <!-- FIN PASO 7 -->
+  </div>
+</body>
+</html>
