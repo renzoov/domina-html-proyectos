@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <!-- PASO 1: Metadatos esenciales del documento -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clara Montes · Arquitectura de información web</title>
+  <meta name="description" content="Ficha profesional en HTML5 semántico de Clara Montes, especialista en documentación técnica y accesibilidad web.">
+  <!-- FIN PASO 1 -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="arriba">
+  <div class="ficha">
+    <!-- PASO 2: Cabecera editorial con título principal y retrato -->
+    <header>
+      <div>
+        <p class="etiqueta">Ficha profesional · Edición 2026</p>
+        <h1>Clara Montes</h1>
+        <p class="rol">Arquitecta de información y diseño editorial en HTML5</p>
+      </div>
+      <figure>
+        <img src="retrato.svg" width="240" height="280" alt="Ilustración geométrica de Clara Montes sobre fondo crema con borde azul cobalto.">
+        <figcaption>Valencia · Trabajo remoto</figcaption>
+      </figure>
+    </header>
+    <!-- FIN PASO 2 -->
+
+    <main>
+      <!-- PASO 3: Biografía con énfasis semántico y fechas reales -->
+      <section aria-labelledby="bio-titulo">
+        <h2 id="bio-titulo">Perfil profesional</h2>
+        <p>
+          Desde <time datetime="2018-09">septiembre de 2018</time> ayudo a equipos de producto y editoriales digitales a estructurar documentación clara antes de escribir una sola regla visual.
+        </p>
+        <p>
+          Mi regla de trabajo es sencilla: <strong>la jerarquía vive en el HTML</strong>, mientras CSS se encarga del aspecto y JavaScript solo entra cuando hace falta <em>interactividad compleja</em>.
+        </p>
+      </section>
+      <!-- FIN PASO 3 -->
+
+      <!-- PASO 4: Hitos con lista y ficha técnica con lista de descripción -->
+      <section aria-labelledby="trayectoria-titulo">
+        <h2 id="trayectoria-titulo">Trayectoria y especialidades</h2>
+        <ul>
+          <li><time datetime="2023">2023</time> – Rediseño semántico de la biblioteca técnica del Archivo Atlántico.</li>
+          <li><time datetime="2021">2021</time> – Auditoría completa de accesibilidad WCAG 2.2 para portal educativo abierto.</li>
+          <li><time datetime="2019">2019</time> – Guías de estilo y estándares de marcado para tres redacciones digitales.</li>
+        </ul>
+
+        <dl>
+          <dt>Estándares</dt>
+          <dd>HTML Living Standard, WAI-ARIA, WCAG 2.2 AA</dd>
+          <dt>Herramientas</dt>
+          <dd>Validador W3C Nu, DevTools Accessibility Tree, lectores NVDA y VoiceOver</dd>
+          <dt>Idiomas</dt>
+          <dd>Español nativo, inglés técnico y lectura en francés</dd>
+        </dl>
+      </section>
+      <!-- FIN PASO 4 -->
+
+      <!-- PASO 5: Cita editorial y selección de trabajos -->
+      <section aria-labelledby="trabajos-titulo">
+        <h2 id="trabajos-titulo">Criterio y trabajos recientes</h2>
+        <blockquote>
+          <p>«Un documento bien marcado funciona igual en un navegador moderno, en un lector de pantalla o en una terminal de texto dentro de veinte años.»</p>
+          <cite>Clara Montes, notas de taller (2025)</cite>
+        </blockquote>
+
+        <div class="proyectos-lista">
+          <article>
+            <h3>Manual de arquitectura web</h3>
+            <p>Sistema de 40 plantillas semánticas sin dependencias externas publicado en <time datetime="2024-11">noviembre de 2024</time>.</p>
+          </article>
+          <article>
+            <h3>Catálogo de lectura accesible</h3>
+            <p>Migración desde maquetación heredada con tablas hacia landmarks nativos y formularios validados en HTML.</p>
+          </article>
+        </div>
+      </section>
+      <!-- FIN PASO 5 -->
+    </main>
+
+    <!-- PASO 6: Bloque de contacto con address y enlace de retorno -->
+    <footer>
+      <address>
+        <strong>Contacto directo</strong>
+        <a href="mailto:clara@ejemplo.es">clara@ejemplo.es</a>
+        <span>Valencia, España · Disponible para auditorías</span>
+      </address>
+      <a class="subir" href="#arriba">Volver arriba ↑</a>
+    </footer>
+    <!-- FIN PASO 6 -->
+  </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-label="Retrato geométrico editorial">
+  <rect width="240" height="280" rx="8" fill="#EFE8D6" />
+  <rect x="14" y="14" width="212" height="252" rx="4" fill="none" stroke="#193A8A" stroke-width="3" />
+  <circle cx="120" cy="108" r="46" fill="#F06A43" opacity="0.22" />
+  <circle cx="120" cy="104" r="34" fill="#193A8A" />
+  <path d="M52 248c6-48 34-76 68-76s62 28 68 76" fill="#193A8A" />
+  <path d="M98 92c12-10 34-10 46 2" fill="none" stroke="#EFE8D6" stroke-width="4" stroke-linecap="round" />
+  <rect x="34" y="28" width="44" height="8" rx="2" fill="#F06A43" />
+  <rect x="34" y="42" width="28" height="5" rx="2" fill="#193A8A" opacity="0.45" />
+</svg>
