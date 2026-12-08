@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atlas Desk · Centro de ayuda sin JS</title>
+  <meta name="description" content="Centro de ayuda interactivo construido únicamente con HTML5 moderno: details exclusivos, popover, hidden until-found y dialog con commandfor.">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <div class="pagina">
+    <!-- PASO 1: Cabecera de soporte y resumen de navegación -->
+    <header class="cabecera">
+      <p class="antetitulo">Soporte técnico · Atlas Desk v4</p>
+      <h1>Centro de ayuda interactivo</h1>
+      <p class="bajada">Todo funciona únicamente con HTML moderno sin scripts: acordeones exclusivos, menú flotante, búsqueda en página y ventana modal nativa.</p>
+    </header>
+    <!-- FIN PASO 1 -->
+
+    <!-- PASO 2: Barra de utilidades con activador popovertarget -->
+    <nav class="barra-utilidades" aria-label="Accesos rápidos de soporte">
+      <button
+        type="button"
+        class="btn-popover"
+        popovertarget="menu-rapido"
+        popovertargetaction="toggle"
+      >
+        Atajos de asistencia ▾
+      </button>
+      <a href="#faq">Cuenta y acceso</a>
+      <a href="#facturacion">Facturación</a>
+      <a href="#busqueda-pagina">Búsqueda en página</a>
+    </nav>
+    <!-- FIN PASO 2 -->
+
+    <!-- PASO 3: Menú flotante nativo con atributo popover="auto" -->
+    <div id="menu-rapido" class="menu-popover" popover="auto">
+      <p class="popover-titulo">Accesos directos</p>
+      <ul>
+        <li><a href="#faq">Recuperar acceso en dos pasos</a></li>
+        <li><a href="#facturacion">Descargar factura rectificativa</a></li>
+        <li><a href="#contacto-directo">Contactar al equipo humano</a></li>
+      </ul>
+      <button
+        type="button"
+        class="btn-cerrar-popover"
+        popovertarget="menu-rapido"
+        popovertargetaction="hide"
+      >
+        Cerrar menú
+      </button>
+    </div>
+    <!-- FIN PASO 3 -->
+
+    <main>
+      <!-- PASO 4: Acordeón exclusivo de cuenta con <details name="..."> -->
+      <section id="faq" aria-labelledby="t-faq">
+        <h2 id="t-faq">Cuenta, seguridad y accesos</h2>
+        <div class="acordeon">
+          <details name="faq-cuenta" open>
+            <summary>¿Cómo activo la verificación en dos pasos con llave física?</summary>
+            <p>Entra en <strong>Preferencias → Seguridad</strong> y registra tu llave compatible con WebAuthn o una aplicación TOTP antes de cerrar tu sesión actual.</p>
+          </details>
+
+          <details name="faq-cuenta">
+            <summary>¿Puedo transferir la propiedad del espacio de trabajo sin perder historial?</summary>
+            <p>Sí. Cualquier persona con rol de administración puede reasignar la titularidad desde el panel de miembros sin interrumpir los enlaces existentes.</p>
+          </details>
+
+          <details name="faq-cuenta">
+            <summary>¿Qué ocurre si caduca el enlace de invitación de un compañero?</summary>
+            <p>Los enlaces expiran automáticamente a las 72 horas por seguridad; basta con emitir una nueva invitación desde el registro pendiente.</p>
+          </details>
+        </div>
+      </section>
+      <!-- FIN PASO 4 -->
+
+      <!-- PASO 5: Segundo acordeón exclusivo para facturación y licencias -->
+      <section id="facturacion" aria-labelledby="t-facturacion">
+        <h2 id="t-facturacion">Facturación y cambios de plan</h2>
+        <div class="acordeon">
+          <details name="faq-facturacion">
+            <summary>¿Se prorratea el importe si añado o reduzco asientos a mitad de mes?</summary>
+            <p>El cálculo es automático por días restantes del ciclo en curso y el ajuste aparece desglosado en el siguiente recibo.</p>
+          </details>
+
+          <details name="faq-facturacion">
+            <summary>¿Cómo solicito una factura rectificativa con número fiscal actualizado?</summary>
+            <p>Actualiza tu identificador fiscal en datos de cobro y pulsa regenerar PDF; también puedes buscar «factura rectificativa» en esta página.</p>
+          </details>
+        </div>
+      </section>
+      <!-- FIN PASO 5 -->
+
+      <!-- PASO 6: Bloque revelable por Ctrl+F usando hidden="until-found" -->
+      <section id="busqueda-pagina" aria-labelledby="t-busqueda">
+        <h2 id="t-busqueda">Notas técnicas indexables en página</h2>
+        <p class="nota-busqueda">Usa <kbd>Ctrl</kbd> + <kbd>F</kbd> (o <kbd>Cmd</kbd> + <kbd>F</kbd>) y busca términos como <code>webhook</code> o <code>rectificativa</code>: el navegador desplegará automáticamente la ficha oculta con <code>hidden="until-found"</code>.</p>
+
+        <article class="ficha-oculta" hidden="until-found">
+          <h3>Referencia rápida de diagnóstico (<code>webhook</code> y <code>factura rectificativa</code>)</h3>
+          <p>Los avisos <code>webhook</code> reintentan hasta cinco veces con retroceso exponencial en códigos 5xx. Para emitir una <strong>factura rectificativa</strong> de ciclos cerrados en 2026, indica el número de serie original desde el modal inferior.</p>
+        </article>
+      </section>
+      <!-- FIN PASO 6 -->
+
+      <!-- PASO 7: Tarjeta de soporte con Invoker Commands (commandfor / command) -->
+      <section id="contacto-directo" class="caja-soporte" aria-labelledby="t-soporte">
+        <div>
+          <h2 id="t-soporte">¿Sigues sin resolver tu incidencia?</h2>
+          <p>Abre el formulario emergente de soporte directo o consulta el estado de la plataforma sin recargar la página.</p>
+        </div>
+        <div class="soporte-acciones">
+          <button
+            type="button"
+            class="btn-primario"
+            commandfor="modal-contacto"
+            command="show-modal"
+          >
+            Abrir ventana de soporte
+          </button>
+          <button
+            type="button"
+            class="btn-secundario"
+            commandfor="aviso-estado"
+            command="toggle-popover"
+          >
+            Ver estado del servicio
+          </button>
+        </div>
+      </section>
+
+      <div id="aviso-estado" class="menu-popover" popover="auto">
+        <p class="popover-titulo">Estado operativo · 100 % en línea</p>
+        <p class="popover-texto">Todos los nodos de autenticación, exportación y webhooks operan sin incidencias registradas hoy.</p>
+      </div>
+      <!-- FIN PASO 7 -->
+    </main>
+
+    <!-- PASO 8: Ventana modal <dialog closedby="any"> controlada con commandfor -->
+    <dialog id="modal-contacto" class="modal" closedby="any" aria-labelledby="t-modal">
+      <div class="modal-cabecera">
+        <h2 id="t-modal">Enviar consulta al equipo de soporte</h2>
+        <button
+          type="button"
+          class="btn-cerrar-modal"
+          commandfor="modal-contacto"
+          command="close"
+          aria-label="Cerrar ventana"
+        >
+          ✕
+        </button>
+      </div>
+
+      <form method="dialog" class="modal-form">
+        <label for="asunto">Asunto breve</label>
+        <input id="asunto" name="asunto" type="text" required placeholder="Ej. Error al verificar dominio">
+
+        <label for="detalle">Descripción del caso</label>
+        <textarea id="detalle" name="detalle" rows="3" required placeholder="Incluye pasos para reproducirlo o código de referencia."></textarea>
+
+        <div class="modal-acciones">
+          <button type="button" class="btn-secundario" commandfor="modal-contacto" command="close">Cancelar</button>
+          <button type="submit" class="btn-primario">Registrar consulta</button>
+        </div>
+      </form>
+    </dialog>
+    <!-- FIN PASO 8 -->
+  </div>
+</body>
+</html>
