@@ -1,0 +1,141 @@
+<!-- MODO: arreglar -->
+<!-- PASO 1: Doctype moderno, idioma, codificación y viewport accesible -->
+<!-- ANTES DEL PASO 1: <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> -->
+<!doctype html> <!-- PASO 1 -->
+<!-- ANTES DEL PASO 1: <html> -->
+<html lang="es"> <!-- PASO 1 -->
+<head>
+  <!-- ANTES DEL PASO 1: <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1"> -->
+  <!-- ANTES DEL PASO 1: <meta name="viewport" content="width=1024, user-scalable=no, maximum-scale=1"> -->
+  <!-- ANTES DEL PASO 1: <title>Inicio</title> -->
+  <meta charset="utf-8"> <!-- PASO 1 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- PASO 1 -->
+  <title>Rueda Libre · Taller de bicicletas en Valparaíso</title> <!-- PASO 1 -->
+<!-- FIN PASO 1 -->
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<!-- PASO 2: Enlace para saltar al contenido y cabecera semántica con <h1> -->
+<!-- ANTES DEL PASO 2: <body bgcolor="#FFFFCC"> -->
+  <!-- ANTES DEL PASO 2: <div class="cabecera"> -->
+    <!-- ANTES DEL PASO 2: <center><font size="7" face="Comic Sans MS"><b>Rueda Libre</b></font></center> -->
+    <!-- ANTES DEL PASO 2: <center><font color="gray"><i>Taller de bicicletas de barrio desde 1998</i></font></center> -->
+  <!-- ANTES DEL PASO 2: </div> -->
+<body> <!-- PASO 2 -->
+  <a class="saltar" href="#contenido">Saltar al contenido principal</a> <!-- PASO 2 -->
+  <header class="cabecera"> <!-- PASO 2 -->
+    <h1>Rueda Libre</h1> <!-- PASO 2 -->
+    <p class="lema">Taller de bicicletas de barrio desde 1998</p> <!-- PASO 2 -->
+  </header> <!-- PASO 2 -->
+<!-- FIN PASO 2 -->
+
+<!-- PASO 3: Navegación real con <nav>, lista y enlaces en lugar de spans clicables -->
+  <!-- ANTES DEL PASO 3: <div class="menu"> -->
+    <!-- ANTES DEL PASO 3: <span class="enlace" onclick="location.href='#servicios'">Servicios</span> | -->
+    <!-- ANTES DEL PASO 3: <span class="enlace" onclick="location.href='#horarios'">Horarios</span> | -->
+    <!-- ANTES DEL PASO 3: <span class="enlace" onclick="location.href='#cita'">Pedir cita</span> -->
+  <!-- ANTES DEL PASO 3: </div> -->
+  <nav class="menu" aria-label="Principal"> <!-- PASO 3 -->
+    <ul> <!-- PASO 3 -->
+      <li><a href="#servicios">Servicios</a></li> <!-- PASO 3 -->
+      <li><a href="#horarios">Horarios</a></li> <!-- PASO 3 -->
+      <li><a href="#cita">Pedir cita</a></li> <!-- PASO 3 -->
+    </ul> <!-- PASO 3 -->
+  </nav> <!-- PASO 3 -->
+<!-- FIN PASO 3 -->
+
+<!-- PASO 4: Landmark <main> como destino del enlace para saltar -->
+  <!-- ANTES DEL PASO 4: <div id="contenido"> -->
+  <main id="contenido" tabindex="-1"> <!-- PASO 4 -->
+<!-- FIN PASO 4 -->
+
+<!-- PASO 5: Sección de servicios con encabezado real, lista e imagen con alt -->
+    <!-- ANTES DEL PASO 5: <div class="bloque" id="servicios"> -->
+      <!-- ANTES DEL PASO 5: <div class="titulo">Nuestros servicios</div> -->
+      <!-- ANTES DEL PASO 5: <img src="medios/taller.svg"> -->
+      <!-- ANTES DEL PASO 5: &bull; Puesta a punto completa en 48 horas<br> -->
+      <!-- ANTES DEL PASO 5: &bull; Cambio de cámaras y cubiertas al momento<br> -->
+      <!-- ANTES DEL PASO 5: &bull; Ajuste de frenos y cambios<br> -->
+      <!-- ANTES DEL PASO 5: &bull; Montaje de bicicletas por piezas<br> -->
+    <!-- ANTES DEL PASO 5: </div> -->
+    <section class="bloque" id="servicios" aria-labelledby="t-servicios"> <!-- PASO 5 -->
+      <h2 id="t-servicios">Nuestros servicios</h2> <!-- PASO 5 -->
+      <img src="medios/taller.svg" alt="Ilustración de una bicicleta de paseo sobre el banco de trabajo del taller" width="320" height="180"> <!-- PASO 5 -->
+      <ul class="servicios"> <!-- PASO 5 -->
+        <li>Puesta a punto completa en 48 horas</li> <!-- PASO 5 -->
+        <li>Cambio de cámaras y cubiertas al momento</li> <!-- PASO 5 -->
+        <li>Ajuste de frenos y cambios</li> <!-- PASO 5 -->
+        <li>Montaje de bicicletas por piezas</li> <!-- PASO 5 -->
+      </ul> <!-- PASO 5 -->
+    </section> <!-- PASO 5 -->
+<!-- FIN PASO 5 -->
+
+<!-- PASO 6: Tabla de horarios con <caption>, encabezados <th> y scope -->
+    <!-- ANTES DEL PASO 6: <div class="bloque" id="horarios"> -->
+      <!-- ANTES DEL PASO 6: <div class="titulo">Horarios</div> -->
+      <!-- ANTES DEL PASO 6: <table class="horarios" border="1" cellpadding="6" width="100%"> -->
+        <!-- ANTES DEL PASO 6: <tr><td><b>Día</b></td><td><b>Mañana</b></td><td><b>Tarde</b></td></tr> -->
+        <!-- ANTES DEL PASO 6: <tr><td>Lunes a viernes</td><td>9:30 – 13:30</td><td>16:00 – 19:30</td></tr> -->
+        <!-- ANTES DEL PASO 6: <tr><td>Sábado</td><td>10:00 – 14:00</td><td>Cerrado</td></tr> -->
+      <!-- ANTES DEL PASO 6: </table> -->
+    <!-- ANTES DEL PASO 6: </div> -->
+    <section class="bloque" id="horarios" aria-labelledby="t-horarios"> <!-- PASO 6 -->
+      <h2 id="t-horarios">Horarios</h2> <!-- PASO 6 -->
+      <table class="horarios"> <!-- PASO 6 -->
+        <caption>Horario de atención del taller (domingos y festivos cerrado)</caption> <!-- PASO 6 -->
+        <thead> <!-- PASO 6 -->
+          <tr><th scope="col">Día</th><th scope="col">Mañana</th><th scope="col">Tarde</th></tr> <!-- PASO 6 -->
+        </thead> <!-- PASO 6 -->
+        <tbody> <!-- PASO 6 -->
+          <tr><th scope="row">Lunes a viernes</th><td>9:30 – 13:30</td><td>16:00 – 19:30</td></tr> <!-- PASO 6 -->
+          <tr><th scope="row">Sábado</th><td>10:00 – 14:00</td><td>Cerrado</td></tr> <!-- PASO 6 -->
+        </tbody> <!-- PASO 6 -->
+      </table> <!-- PASO 6 -->
+    </section> <!-- PASO 6 -->
+<!-- FIN PASO 6 -->
+
+<!-- PASO 7: Formulario de cita con <label>, tipos correctos y <button> real -->
+    <!-- ANTES DEL PASO 7: <div class="bloque" id="cita"> -->
+      <!-- ANTES DEL PASO 7: <div class="titulo">Pide cita</div> -->
+      <!-- ANTES DEL PASO 7: <form class="form-cita" action="#cita" method="get"> -->
+        <!-- ANTES DEL PASO 7: <input type="text" name="nombre" placeholder="Nombre"> -->
+        <!-- ANTES DEL PASO 7: <input type="text" name="correo" placeholder="Correo"> -->
+        <!-- ANTES DEL PASO 7: <select name="servicio"><option>Puesta a punto</option><option>Cámaras y cubiertas</option><option>Frenos y cambios</option></select> -->
+        <!-- ANTES DEL PASO 7: <div class="boton" onclick="document.forms[0].submit()">Enviar</div> -->
+      <!-- ANTES DEL PASO 7: </form> -->
+    <!-- ANTES DEL PASO 7: </div> -->
+    <section class="bloque" id="cita" aria-labelledby="t-cita"> <!-- PASO 7 -->
+      <h2 id="t-cita">Pide cita en el taller</h2> <!-- PASO 7 -->
+      <form class="form-cita" action="#cita" method="get"> <!-- PASO 7 -->
+        <label for="nombre">Nombre</label> <!-- PASO 7 -->
+        <input id="nombre" name="nombre" type="text" autocomplete="name" required> <!-- PASO 7 -->
+        <label for="correo">Correo electrónico</label> <!-- PASO 7 -->
+        <input id="correo" name="correo" type="email" autocomplete="email" required> <!-- PASO 7 -->
+        <label for="servicio">Servicio</label> <!-- PASO 7 -->
+        <select id="servicio" name="servicio" required> <!-- PASO 7 -->
+          <option value="">Elige un servicio</option> <!-- PASO 7 -->
+          <option>Puesta a punto</option> <!-- PASO 7 -->
+          <option>Cámaras y cubiertas</option> <!-- PASO 7 -->
+          <option>Frenos y cambios</option> <!-- PASO 7 -->
+        </select> <!-- PASO 7 -->
+        <button type="submit" class="boton">Pedir cita</button> <!-- PASO 7 -->
+      </form> <!-- PASO 7 -->
+    </section> <!-- PASO 7 -->
+<!-- FIN PASO 7 -->
+
+<!-- PASO 8: Cierre de <main> y pie semántico sin <marquee> ni <font> -->
+  <!-- ANTES DEL PASO 8: </div> -->
+  <!-- ANTES DEL PASO 8: <div class="pie"> -->
+    <!-- ANTES DEL PASO 8: <marquee>¡¡OFERTA!! Revisión gratis de frenos en octubre</marquee> -->
+    <!-- ANTES DEL PASO 8: <font size="2">Calle Almirante Montt 214, Valparaíso · Tel. 32 245 1180<br>(c) 2009 Rueda Libre</font> -->
+  <!-- ANTES DEL PASO 8: </div> -->
+  </main> <!-- PASO 8 -->
+  <footer class="pie"> <!-- PASO 8 -->
+    <p class="aviso"><strong>Oferta de octubre:</strong> revisión de frenos gratis con cualquier puesta a punto.</p> <!-- PASO 8 -->
+    <address> <!-- PASO 8 -->
+      Calle Almirante Montt 214, Valparaíso · <a href="tel:+56322451180">+56 32 245 1180</a> <!-- PASO 8 -->
+    </address> <!-- PASO 8 -->
+    <p><small>© 2026 Rueda Libre</small></p> <!-- PASO 8 -->
+  </footer> <!-- PASO 8 -->
+<!-- FIN PASO 8 -->
+</body>
+</html>

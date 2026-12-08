@@ -15,9 +15,9 @@ El CSS base (`estilos.css`) y los recursos gráficos de cada proyecto ya vienen 
 | 05 | [Galería multimedia adaptable](05-galeria-multimedia/) | Intermedio | Publicado | [Ver guía](https://domina-html.pages.dev/proyectos/galeria-multimedia) | [Ver demo](https://domina-html.pages.dev/proyectos/galeria-multimedia/demo/) |
 | 06 | [Formulario completo de inscripción](06-formulario-de-reserva/) | Avanzado | Publicado | [Ver guía](https://domina-html.pages.dev/proyectos/formulario-de-reserva) | [Ver demo](https://domina-html.pages.dev/proyectos/formulario-de-reserva/demo/) |
 | 07 | [Centro de ayuda interactivo sin JS](07-centro-de-ayuda/) | Avanzado | Publicado | [Ver guía](https://domina-html.pages.dev/proyectos/centro-de-ayuda) | [Ver demo](https://domina-html.pages.dev/proyectos/centro-de-ayuda/demo/) |
-| 08 | Auditoría y rescate de HTML roto | Proyecto final | Próximamente | — | — |
+| 08 | [Auditoría y rescate de HTML roto](08-rescate-html-roto/) | Proyecto final | Publicado | [Ver guía](https://domina-html.pages.dev/proyectos/rescate-html-roto) | [Ver demo](https://domina-html.pages.dev/proyectos/rescate-html-roto/demo/) |
 
-> El mapa completo de proyectos vive en [domina-html.pages.dev/proyectos](https://domina-html.pages.dev/proyectos). El proyecto 08 se publicará próximamente.
+> El mapa completo de proyectos vive en [domina-html.pages.dev/proyectos](https://domina-html.pages.dev/proyectos).
 
 ## Estructura de cada carpeta
 

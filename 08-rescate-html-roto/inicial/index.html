@@ -1,0 +1,57 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+  <meta name="viewport" content="width=1024, user-scalable=no, maximum-scale=1">
+  <title>Inicio</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body bgcolor="#FFFFCC">
+  <div class="cabecera">
+    <center><font size="7" face="Comic Sans MS"><b>Rueda Libre</b></font></center>
+    <center><font color="gray"><i>Taller de bicicletas de barrio desde 1998</i></font></center>
+  </div>
+
+  <div class="menu">
+    <span class="enlace" onclick="location.href='#servicios'">Servicios</span> |
+    <span class="enlace" onclick="location.href='#horarios'">Horarios</span> |
+    <span class="enlace" onclick="location.href='#cita'">Pedir cita</span>
+  </div>
+
+  <div id="contenido">
+
+    <div class="bloque" id="servicios">
+      <div class="titulo">Nuestros servicios</div>
+      <img src="medios/taller.svg">
+      &bull; Puesta a punto completa en 48 horas<br>
+      &bull; Cambio de cámaras y cubiertas al momento<br>
+      &bull; Ajuste de frenos y cambios<br>
+      &bull; Montaje de bicicletas por piezas<br>
+    </div>
+
+    <div class="bloque" id="horarios">
+      <div class="titulo">Horarios</div>
+      <table class="horarios" border="1" cellpadding="6" width="100%">
+        <tr><td><b>Día</b></td><td><b>Mañana</b></td><td><b>Tarde</b></td></tr>
+        <tr><td>Lunes a viernes</td><td>9:30 – 13:30</td><td>16:00 – 19:30</td></tr>
+        <tr><td>Sábado</td><td>10:00 – 14:00</td><td>Cerrado</td></tr>
+      </table>
+    </div>
+
+    <div class="bloque" id="cita">
+      <div class="titulo">Pide cita</div>
+      <form class="form-cita" action="#cita" method="get">
+        <input type="text" name="nombre" placeholder="Nombre">
+        <input type="text" name="correo" placeholder="Correo">
+        <select name="servicio"><option>Puesta a punto</option><option>Cámaras y cubiertas</option><option>Frenos y cambios</option></select>
+        <div class="boton" onclick="document.forms[0].submit()">Enviar</div>
+      </form>
+    </div>
+
+  </div>
+  <div class="pie">
+    <marquee>¡¡OFERTA!! Revisión gratis de frenos en octubre</marquee>
+    <font size="2">Calle Almirante Montt 214, Valparaíso · Tel. 32 245 1180<br>(c) 2009 Rueda Libre</font>
+  </div>
+</body>
+</html>
